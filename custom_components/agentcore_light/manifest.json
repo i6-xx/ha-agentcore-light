@@ -1,0 +1,25 @@
+{
+  "domain": "agentcore_light",
+  "name": "AgentCore Light",
+  "version": "0.3.0",
+  "bluetooth": [
+    {
+      "local_name": "AgentCore-Light-BLE",
+      "connectable": true
+    }
+  ],
+  "config_flow": true,
+  "codeowners": [
+    "@i6-xx"
+  ],
+  "dependencies": [
+    "bluetooth"
+  ],
+  "documentation": "https://github.com/i6-xx/ha-agentcore-light",
+  "integration_type": "device",
+  "iot_class": "local_poll",
+  "requirements": [
+    "bleak-retry-connector==4.7.1"
+  ],
+  "issue_tracker": "https://github.com/i6-xx/ha-agentcore-light/issues"
+}

@@ -1,0 +1,22 @@
+{
+  "title": "AgentCore Light",
+  "config": {
+    "flow_title": "{name} ({address})",
+    "step": {
+      "user": {
+        "title": "Connect AgentCore Light",
+        "description": "Power the light on in Bluetooth mode near an active Bluetooth proxy. Enter its Bluetooth address. Home Assistant controls the lights while this integration is enabled.",
+        "data": {"address": "Bluetooth address"}
+      },
+      "bluetooth_confirm": {
+        "title": "Set up AgentCore Light",
+        "description": "Add the light at {address}? Home Assistant will keep a BLE control session open while this integration is enabled."
+      }
+    },
+    "error": {
+      "invalid_address": "Enter a Bluetooth address such as AA:BB:CC:DD:EE:FF.",
+      "cannot_connect": "The light is not visible through a connectable Bluetooth adapter or proxy. Check power, Bluetooth mode and range."
+    },
+    "abort": {"already_configured": "This light is already configured."}
+  }
+}
