@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.2
+
+- Repackage the validated HACS submission with noreply commit metadata.
+
 ## 0.3.1
 
 - Bundle the brand icon inside the integration for HA and HACS discovery.
