@@ -14,6 +14,6 @@ manifest = json.loads((integration / "manifest.json").read_text())
 for key in ("domain", "name", "version", "config_flow", "documentation", "issue_tracker", "codeowners"):
     assert key in manifest, f"Missing manifest field: {key}"
 assert manifest["domain"] == integration.name
-assert (root / "brand/icon.png").is_file()
+assert (integration / "brand/icon.png").is_file()
 assert (root / "README.md").is_file()
 print(f"Validated {manifest['name']} {manifest['version']}")

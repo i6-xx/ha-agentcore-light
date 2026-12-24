@@ -35,6 +35,10 @@ serialization, ownership conflicts, missing acknowledgements, independent lights
 shared effects, connection recovery, buzzer settings, and ringtone lifecycle.
 The full integration suite contains **25 tests**.
 
+The **Validate** GitHub Actions workflow runs HACS, Hassfest, and the complete
+integration suite on pushes and pull requests, with a daily validation run.
+HACS validation must pass with no ignored checks before a catalog submission.
+
 The hardware protocol was separately verified with an AgentCore-Light and an
 M5Atom proxy. Hardware and end-to-end sound quality cannot be established by the
 simulated tests alone.

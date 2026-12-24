@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.1
+
+- Bundle the brand icon inside the integration for HA and HACS discovery.
+- Add automated HACS, Hassfest, and integration-test validation.
+- Normalize manifest metadata for HACS default-catalog submission.
+
 ## 0.3.0
 
 - Add an original retro phone ringtone and a playback indicator.
