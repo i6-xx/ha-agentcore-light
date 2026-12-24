@@ -18,6 +18,8 @@ with zipfile.ZipFile(archive, "w", zipfile.ZIP_DEFLATED) as bundle:
             bundle.write(path, path.relative_to(root))
     for name in ("README.md", "LICENSE", "CHANGELOG.md"):
         bundle.write(root / name, name)
+    for path in sorted((root / "docs/images").glob("*.png")):
+        bundle.write(path, path.relative_to(root))
 with zipfile.ZipFile(archive) as bundle:
     assert bundle.testzip() is None
 archive.with_suffix(".zip.sha256").write_text(

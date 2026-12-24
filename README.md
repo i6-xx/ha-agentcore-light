@@ -1,5 +1,7 @@
 # AgentCore Light for Home Assistant
 
+![Illustrated overview of AgentCore Light connected to Home Assistant over Bluetooth LE](docs/images/overview.png)
+
 Control an **AgentCore-Light traffic light over Bluetooth LE**, including through
 an active ESPHome Bluetooth proxy. Red, yellow, and green are separate dimmable
 Home Assistant lights. The integration also exposes the buzzer and battery status.
