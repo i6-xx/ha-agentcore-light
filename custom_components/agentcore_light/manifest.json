@@ -16,10 +16,10 @@
   ],
   "documentation": "https://github.com/i6-xx/ha-agentcore-light",
   "integration_type": "device",
-  "iot_class": "local_poll",
+  "iot_class": "local_polling",
   "issue_tracker": "https://github.com/i6-xx/ha-agentcore-light/issues",
   "requirements": [
-    "bleak-retry-connector==4.7.1"
+    "bleak-retry-connector>=4.7.1"
   ],
   "version": "0.3.1"
 }
